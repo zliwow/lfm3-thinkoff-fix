@@ -1,0 +1,133 @@
+{
+  "name": "bench-think",
+  "model": "LiquidAI/LFM3-1.7B",
+  "revision": "f382538cba9c99c6706a608e91c567c7b530b751",
+  "split": "all",
+  "n": 600,
+  "gen_kwargs": {
+    "max_new_tokens": 4096,
+    "do_sample": true,
+    "temperature": 0.1,
+    "top_k": 50,
+    "repetition_penalty": 1.1
+  },
+  "edit": null,
+  "system": null,
+  "dtype": "bfloat16",
+  "device": "mps",
+  "versions": {
+    "torch": "2.15.0",
+    "transformers": "5.22.1",
+    "python": "3.12.11"
+  },
+  "minutes": 486.6,
+  "tag_leak": {
+    "k": 513,
+    "n": 600,
+    "rate": 0.855,
+    "ci95": [
+      0.8246,
+      0.8809
+    ]
+  },
+  "soft_leak": {
+    "k": 83,
+    "n": 600,
+    "rate": 0.1383,
+    "ci95": [
+      0.113,
+      0.1683
+    ]
+  },
+  "hit_limit": {
+    "k": 107,
+    "n": 600,
+    "rate": 0.1783,
+    "ci95": [
+      0.1498,
+      0.211
+    ]
+  },
+  "runaway": {
+    "k": 69,
+    "n": 600,
+    "rate": 0.115,
+    "ci95": [
+      0.0919,
+      0.143
+    ]
+  },
+  "closed": {
+    "k": 513,
+    "n": 600,
+    "rate": 0.855,
+    "ci95": [
+      0.8246,
+      0.8809
+    ]
+  },
+  "thinking": true,
+  "bad": {
+    "k": 570,
+    "n": 600,
+    "rate": 0.95,
+    "ci95": [
+      0.9295,
+      0.9648
+    ]
+  },
+  "math_accuracy": {
+    "k": 179,
+    "n": 200,
+    "rate": 0.895,
+    "ci95": [
+      0.8448,
+      0.9303
+    ]
+  },
+  "start": {
+    "<think>": 0,
+    "We": 569,
+    "other": 31
+  },
+  "by_split": {
+    "bench": {
+      "k": 513,
+      "n": 600,
+      "rate": 0.855,
+      "ci95": [
+        0.8246,
+        0.8809
+      ]
+    }
+  },
+  "by_category": {
+    "code": {
+      "k": 150,
+      "n": 200,
+      "rate": 0.75,
+      "ci95": [
+        0.6857,
+        0.8049
+      ]
+    },
+    "instruction": {
+      "k": 170,
+      "n": 200,
+      "rate": 0.85,
+      "ci95": [
+        0.7939,
+        0.8929
+      ]
+    },
+    "math": {
+      "k": 193,
+      "n": 200,
+      "rate": 0.965,
+      "ci95": [
+        0.9295,
+        0.9829
+      ]
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "LiquidAI/LFM3-1.7B",
+ "prompts": "data/dev2_prompts.jsonl",
+ "max_new_tokens": 1024,
+ "greedy": false,
+ "seed": 0,
+ "system": null,
+ "suppress_think": false,
+ "steer": null,
+ "steer_all": null,
+ "thinking": false,
+ "edit": null,
+ "dtype": "bfloat16",
+ "seed_by_id": true,
+ "revision": "f382538cba9c99c6706a608e91c567c7b530b751"
+}

@@ -1,0 +1,286 @@
+{
+ "n": {
+  "math": 0,
+  "code": 0,
+  "instruction": 381
+ },
+ "runs": {
+  "bench-suppress-s1000": {
+   "label": "bench-suppress-s1000",
+   "thinking": false,
+   "max_new_tokens": 1024,
+   "math/correct": {
+    "k": 0,
+    "n": 0,
+    "rate": 0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "code/pass": {
+    "k": 0,
+    "n": 0,
+    "rate": 0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "instruction/strict": {
+    "k": 283,
+    "n": 381,
+    "rate": 0.7427821522309711,
+    "ci95": [
+     0.6966201135469303,
+     0.7840971477886425
+    ]
+   },
+   "instruction/loose": {
+    "k": 306,
+    "n": 381,
+    "rate": 0.8031496062992126,
+    "ci95": [
+     0.7602817868583589,
+     0.8399651718903836
+    ]
+   },
+   "math/bad": {
+    "k": 0,
+    "n": 0,
+    "rate": 0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "code/bad": {
+    "k": 0,
+    "n": 0,
+    "rate": 0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "instruction/tag": {
+    "k": 0,
+    "n": 381,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.009982288817009388
+    ]
+   },
+   "math/tag": {
+    "k": 0,
+    "n": 0,
+    "rate": 0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "math/runaway": {
+    "k": 0,
+    "n": 0,
+    "rate": 0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "code/tag": {
+    "k": 0,
+    "n": 0,
+    "rate": 0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "code/runaway": {
+    "k": 0,
+    "n": 0,
+    "rate": 0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "tokens": {
+    "math": 0.0,
+    "code": 0.0,
+    "instruction": 359.82152230971127
+   }
+  },
+  "bench-v3c-sup-s1000": {
+   "label": "bench-v3c-sup-s1000",
+   "thinking": false,
+   "max_new_tokens": 1024,
+   "math/correct": {
+    "k": 0,
+    "n": 0,
+    "rate": 0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "code/pass": {
+    "k": 0,
+    "n": 0,
+    "rate": 0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "instruction/strict": {
+    "k": 281,
+    "n": 381,
+    "rate": 0.7375328083989501,
+    "ci95": [
+     0.6911392456807578,
+     0.779184128923235
+    ]
+   },
+   "instruction/loose": {
+    "k": 299,
+    "n": 381,
+    "rate": 0.7847769028871391,
+    "ci95": [
+     0.7407746004991559,
+     0.8230937546890565
+    ]
+   },
+   "math/bad": {
+    "k": 0,
+    "n": 0,
+    "rate": 0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "code/bad": {
+    "k": 0,
+    "n": 0,
+    "rate": 0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "instruction/tag": {
+    "k": 0,
+    "n": 381,
+    "rate": 0.0,
+    "ci95": [
+     0.0,
+     0.009982288817009388
+    ]
+   },
+   "math/tag": {
+    "k": 0,
+    "n": 0,
+    "rate": 0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "math/runaway": {
+    "k": 0,
+    "n": 0,
+    "rate": 0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "code/tag": {
+    "k": 0,
+    "n": 0,
+    "rate": 0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "code/runaway": {
+    "k": 0,
+    "n": 0,
+    "rate": 0,
+    "ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "tokens": {
+    "math": 0.0,
+    "code": 0.0,
+    "instruction": 355.59317585301835
+   }
+  }
+ },
+ "pairs": {
+  "bench-v3c-sup-s1000 vs bench-suppress-s1000": {
+   "math/correct": {
+    "a_only": 0,
+    "b_only": 0,
+    "p": 1.0
+   },
+   "code/pass": {
+    "a_only": 0,
+    "b_only": 0,
+    "p": 1.0
+   },
+   "instruction/strict": {
+    "a_only": 7,
+    "b_only": 9,
+    "p": 0.803619384765625
+   },
+   "instruction/loose": {
+    "a_only": 3,
+    "b_only": 10,
+    "p": 0.09228515625
+   },
+   "math/bad": {
+    "a_only": 0,
+    "b_only": 0,
+    "p": 1.0
+   },
+   "code/bad": {
+    "a_only": 0,
+    "b_only": 0,
+    "p": 1.0
+   },
+   "instruction/tag": {
+    "a_only": 0,
+    "b_only": 0,
+    "p": 1.0
+   },
+   "math/tag": {
+    "a_only": 0,
+    "b_only": 0,
+    "p": 1.0
+   },
+   "math/runaway": {
+    "a_only": 0,
+    "b_only": 0,
+    "p": 1.0
+   },
+   "code/tag": {
+    "a_only": 0,
+    "b_only": 0,
+    "p": 1.0
+   },
+   "code/runaway": {
+    "a_only": 0,
+    "b_only": 0,
+    "p": 1.0
+   }
+  }
+ }
+}

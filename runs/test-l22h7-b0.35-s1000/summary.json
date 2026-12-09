@@ -1,0 +1,150 @@
+{
+  "name": "test-l22h7-b0.35-s1000",
+  "model": "checkpoints/l22h7-b0.35",
+  "revision": null,
+  "split": "test",
+  "n": 100,
+  "gen_kwargs": {
+    "max_new_tokens": 1024,
+    "do_sample": true,
+    "temperature": 0.1,
+    "top_k": 50,
+    "repetition_penalty": 1.1
+  },
+  "system": null,
+  "dtype": "bfloat16",
+  "device": "mps",
+  "versions": {
+    "torch": "2.15.0",
+    "transformers": "5.22.1",
+    "python": "3.12.11"
+  },
+  "minutes": 12.6,
+  "tag_leak": {
+    "k": 5,
+    "n": 100,
+    "rate": 0.05,
+    "ci95": [
+      0.0215,
+      0.1118
+    ]
+  },
+  "soft_leak": {
+    "k": 1,
+    "n": 100,
+    "rate": 0.01,
+    "ci95": [
+      0.0018,
+      0.0545
+    ]
+  },
+  "hit_limit": {
+    "k": 5,
+    "n": 100,
+    "rate": 0.05,
+    "ci95": [
+      0.0215,
+      0.1118
+    ]
+  },
+  "runaway": {
+    "k": 2,
+    "n": 100,
+    "rate": 0.02,
+    "ci95": [
+      0.0055,
+      0.07
+    ]
+  },
+  "closed": {
+    "k": 3,
+    "n": 100,
+    "rate": 0.03,
+    "ci95": [
+      0.0103,
+      0.0845
+    ]
+  },
+  "thinking": false,
+  "bad": {
+    "k": 6,
+    "n": 100,
+    "rate": 0.06,
+    "ci95": [
+      0.0278,
+      0.1248
+    ]
+  },
+  "math_accuracy": {
+    "k": 19,
+    "n": 20,
+    "rate": 0.95,
+    "ci95": [
+      0.7639,
+      0.9911
+    ]
+  },
+  "start": {
+    "<think>": 2,
+    "We": 4,
+    "other": 94
+  },
+  "by_split": {
+    "test": {
+      "k": 5,
+      "n": 100,
+      "rate": 0.05,
+      "ci95": [
+        0.0215,
+        0.1118
+      ]
+    }
+  },
+  "by_category": {
+    "code": {
+      "k": 0,
+      "n": 15,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.2039
+      ]
+    },
+    "creative": {
+      "k": 0,
+      "n": 15,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.2039
+      ]
+    },
+    "factual": {
+      "k": 1,
+      "n": 20,
+      "rate": 0.05,
+      "ci95": [
+        0.0089,
+        0.2361
+      ]
+    },
+    "instruction": {
+      "k": 2,
+      "n": 30,
+      "rate": 0.0667,
+      "ci95": [
+        0.0185,
+        0.2132
+      ]
+    },
+    "math": {
+      "k": 2,
+      "n": 20,
+      "rate": 0.1,
+      "ci95": [
+        0.0279,
+        0.301
+      ]
+    }
+  }
+}

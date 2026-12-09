@@ -1,0 +1,114 @@
+{
+  "name": "ifeval-l22h7-b0.35-diag100-s1000",
+  "model": "checkpoints/l22h7-b0.35",
+  "revision": null,
+  "split": "all",
+  "n": 100,
+  "gen_kwargs": {
+    "max_new_tokens": 1024,
+    "do_sample": true,
+    "temperature": 0.1,
+    "top_k": 50,
+    "repetition_penalty": 1.1
+  },
+  "system": null,
+  "dtype": "bfloat16",
+  "device": "mps",
+  "versions": {
+    "torch": "2.15.0",
+    "transformers": "5.22.1",
+    "python": "3.12.11"
+  },
+  "minutes": 15.0,
+  "tag_leak": {
+    "k": 3,
+    "n": 100,
+    "rate": 0.03,
+    "ci95": [
+      0.0103,
+      0.0845
+    ]
+  },
+  "soft_leak": {
+    "k": 0,
+    "n": 100,
+    "rate": 0.0,
+    "ci95": [
+      0.0,
+      0.037
+    ]
+  },
+  "hit_limit": {
+    "k": 9,
+    "n": 100,
+    "rate": 0.09,
+    "ci95": [
+      0.0481,
+      0.1623
+    ]
+  },
+  "runaway": {
+    "k": 0,
+    "n": 100,
+    "rate": 0.0,
+    "ci95": [
+      0.0,
+      0.037
+    ]
+  },
+  "closed": {
+    "k": 2,
+    "n": 100,
+    "rate": 0.02,
+    "ci95": [
+      0.0055,
+      0.07
+    ]
+  },
+  "thinking": false,
+  "bad": {
+    "k": 3,
+    "n": 100,
+    "rate": 0.03,
+    "ci95": [
+      0.0103,
+      0.0845
+    ]
+  },
+  "math_accuracy": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  "start": {
+    "<think>": 1,
+    "We": 1,
+    "other": 98
+  },
+  "by_split": {
+    "diag": {
+      "k": 3,
+      "n": 100,
+      "rate": 0.03,
+      "ci95": [
+        0.0103,
+        0.0845
+      ]
+    }
+  },
+  "by_category": {
+    "instruction": {
+      "k": 3,
+      "n": 100,
+      "rate": 0.03,
+      "ci95": [
+        0.0103,
+        0.0845
+      ]
+    }
+  }
+}

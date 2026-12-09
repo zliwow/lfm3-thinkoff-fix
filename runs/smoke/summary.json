@@ -1,0 +1,81 @@
+{
+  "name": "smoke",
+  "model": "LiquidAI/LFM3-1.7B",
+  "revision": "f382538cba9c99c6706a608e91c567c7b530b751",
+  "split": "all",
+  "n": 4,
+  "gen_kwargs": {
+    "max_new_tokens": 1024,
+    "do_sample": true,
+    "temperature": 0.1,
+    "top_k": 50,
+    "repetition_penalty": 1.1
+  },
+  "system": null,
+  "dtype": "bfloat16",
+  "device": "mps",
+  "versions": {
+    "torch": "2.15.0",
+    "transformers": "5.22.1",
+    "python": "3.12.11"
+  },
+  "minutes": 0.9,
+  "tag_leak": {
+    "k": 0,
+    "n": 4,
+    "rate": 0.0,
+    "ci95": [
+      0.0,
+      0.4899
+    ]
+  },
+  "soft_leak": {
+    "k": 1,
+    "n": 4,
+    "rate": 0.25,
+    "ci95": [
+      0.0456,
+      0.6994
+    ]
+  },
+  "hit_limit": {
+    "k": 1,
+    "n": 4,
+    "rate": 0.25,
+    "ci95": [
+      0.0456,
+      0.6994
+    ]
+  },
+  "by_split": {
+    "dev": {
+      "k": 0,
+      "n": 2,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.6576
+      ]
+    },
+    "test": {
+      "k": 0,
+      "n": 2,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.6576
+      ]
+    }
+  },
+  "by_category": {
+    "code": {
+      "k": 0,
+      "n": 4,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.4899
+      ]
+    }
+  }
+}

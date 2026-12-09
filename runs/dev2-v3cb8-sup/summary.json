@@ -1,0 +1,137 @@
+{
+  "name": "dev2-v3cb8-sup",
+  "model": "LiquidAI/LFM3-1.7B",
+  "revision": "f382538cba9c99c6706a608e91c567c7b530b751",
+  "split": "all",
+  "n": 628,
+  "gen_kwargs": {
+    "max_new_tokens": 1024,
+    "do_sample": true,
+    "temperature": 0.1,
+    "top_k": 50,
+    "repetition_penalty": 1.1,
+    "suppress_tokens": [
+      124901,
+      124902
+    ]
+  },
+  "edit": "edits/v3c-b8.pt",
+  "system": null,
+  "dtype": "bfloat16",
+  "device": "mps",
+  "versions": {
+    "torch": "2.15.0",
+    "transformers": "5.22.1",
+    "python": "3.12.11"
+  },
+  "minutes": 36.1,
+  "tag_leak": {
+    "k": 0,
+    "n": 628,
+    "rate": 0.0,
+    "ci95": [
+      0.0,
+      0.0061
+    ]
+  },
+  "soft_leak": {
+    "k": 122,
+    "n": 628,
+    "rate": 0.1943,
+    "ci95": [
+      0.1652,
+      0.227
+    ]
+  },
+  "hit_limit": {
+    "k": 62,
+    "n": 628,
+    "rate": 0.0987,
+    "ci95": [
+      0.0778,
+      0.1246
+    ]
+  },
+  "runaway": {
+    "k": 62,
+    "n": 628,
+    "rate": 0.0987,
+    "ci95": [
+      0.0778,
+      0.1246
+    ]
+  },
+  "closed": {
+    "k": 0,
+    "n": 628,
+    "rate": 0.0,
+    "ci95": [
+      0.0,
+      0.0061
+    ]
+  },
+  "thinking": false,
+  "bad": {
+    "k": 62,
+    "n": 628,
+    "rate": 0.0987,
+    "ci95": [
+      0.0778,
+      0.1246
+    ]
+  },
+  "math_accuracy": {
+    "k": 367,
+    "n": 400,
+    "rate": 0.9175,
+    "ci95": [
+      0.8864,
+      0.9407
+    ]
+  },
+  "start": {
+    "<think>": 0,
+    "We": 261,
+    "other": 367
+  },
+  "by_split": {
+    "dev2": {
+      "k": 0,
+      "n": 628,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.0061
+      ]
+    }
+  },
+  "by_category": {
+    "code": {
+      "k": 0,
+      "n": 150,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.025
+      ]
+    },
+    "legit_we": {
+      "k": 0,
+      "n": 78,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.0469
+      ]
+    },
+    "math": {
+      "k": 0,
+      "n": 400,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.0095
+      ]
+    }
+  }
+}

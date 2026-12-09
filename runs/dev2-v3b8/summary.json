@@ -1,0 +1,133 @@
+{
+  "name": "dev2-v3b8",
+  "model": "LiquidAI/LFM3-1.7B",
+  "revision": "f382538cba9c99c6706a608e91c567c7b530b751",
+  "split": "all",
+  "n": 378,
+  "gen_kwargs": {
+    "max_new_tokens": 1024,
+    "do_sample": true,
+    "temperature": 0.1,
+    "top_k": 50,
+    "repetition_penalty": 1.1
+  },
+  "edit": "edits/v3-b8.pt",
+  "system": null,
+  "dtype": "bfloat16",
+  "device": "mps",
+  "versions": {
+    "torch": "2.15.0",
+    "transformers": "5.22.1",
+    "python": "3.12.11"
+  },
+  "minutes": 102.2,
+  "tag_leak": {
+    "k": 11,
+    "n": 378,
+    "rate": 0.0291,
+    "ci95": [
+      0.0163,
+      0.0514
+    ]
+  },
+  "soft_leak": {
+    "k": 4,
+    "n": 378,
+    "rate": 0.0106,
+    "ci95": [
+      0.0041,
+      0.0269
+    ]
+  },
+  "hit_limit": {
+    "k": 37,
+    "n": 378,
+    "rate": 0.0979,
+    "ci95": [
+      0.0719,
+      0.132
+    ]
+  },
+  "runaway": {
+    "k": 37,
+    "n": 378,
+    "rate": 0.0979,
+    "ci95": [
+      0.0719,
+      0.132
+    ]
+  },
+  "closed": {
+    "k": 11,
+    "n": 378,
+    "rate": 0.0291,
+    "ci95": [
+      0.0163,
+      0.0514
+    ]
+  },
+  "thinking": false,
+  "bad": {
+    "k": 45,
+    "n": 378,
+    "rate": 0.119,
+    "ci95": [
+      0.0902,
+      0.1556
+    ]
+  },
+  "math_accuracy": {
+    "k": 130,
+    "n": 150,
+    "rate": 0.8667,
+    "ci95": [
+      0.803,
+      0.912
+    ]
+  },
+  "start": {
+    "<think>": 0,
+    "We": 78,
+    "other": 300
+  },
+  "by_split": {
+    "dev2": {
+      "k": 11,
+      "n": 378,
+      "rate": 0.0291,
+      "ci95": [
+        0.0163,
+        0.0514
+      ]
+    }
+  },
+  "by_category": {
+    "code": {
+      "k": 3,
+      "n": 150,
+      "rate": 0.02,
+      "ci95": [
+        0.0068,
+        0.0571
+      ]
+    },
+    "legit_we": {
+      "k": 6,
+      "n": 78,
+      "rate": 0.0769,
+      "ci95": [
+        0.0357,
+        0.1578
+      ]
+    },
+    "math": {
+      "k": 2,
+      "n": 150,
+      "rate": 0.0133,
+      "ci95": [
+        0.0037,
+        0.0473
+      ]
+    }
+  }
+}

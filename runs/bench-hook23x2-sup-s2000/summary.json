@@ -1,0 +1,120 @@
+{
+  "name": "bench-hook23x2-sup-s2000",
+  "model": "LiquidAI/LFM3-1.7B",
+  "revision": "f382538cba9c99c6706a608e91c567c7b530b751",
+  "split": "all",
+  "n": 381,
+  "gen_kwargs": {
+    "max_new_tokens": 1024,
+    "do_sample": true,
+    "temperature": 0.1,
+    "top_k": 50,
+    "repetition_penalty": 1.1,
+    "steer": "23:23:2",
+    "suppress_tokens": [
+      124901,
+      124902
+    ]
+  },
+  "edit": null,
+  "system": null,
+  "dtype": "bfloat16",
+  "device": "mps",
+  "versions": {
+    "torch": "2.15.0",
+    "transformers": "5.22.1",
+    "python": "3.12.11"
+  },
+  "minutes": 35.7,
+  "tag_leak": {
+    "k": 0,
+    "n": 381,
+    "rate": 0.0,
+    "ci95": [
+      0.0,
+      0.01
+    ]
+  },
+  "soft_leak": {
+    "k": 3,
+    "n": 381,
+    "rate": 0.0079,
+    "ci95": [
+      0.0027,
+      0.0229
+    ]
+  },
+  "hit_limit": {
+    "k": 30,
+    "n": 381,
+    "rate": 0.0787,
+    "ci95": [
+      0.0557,
+      0.1102
+    ]
+  },
+  "runaway": {
+    "k": 0,
+    "n": 381,
+    "rate": 0.0,
+    "ci95": [
+      0.0,
+      0.01
+    ]
+  },
+  "closed": {
+    "k": 0,
+    "n": 381,
+    "rate": 0.0,
+    "ci95": [
+      0.0,
+      0.01
+    ]
+  },
+  "thinking": false,
+  "bad": {
+    "k": 0,
+    "n": 381,
+    "rate": 0.0,
+    "ci95": [
+      0.0,
+      0.01
+    ]
+  },
+  "math_accuracy": {
+    "k": 0,
+    "n": 0,
+    "rate": null,
+    "ci95": [
+      0.0,
+      0.0
+    ]
+  },
+  "start": {
+    "<think>": 0,
+    "We": 0,
+    "other": 381
+  },
+  "by_split": {
+    "bench": {
+      "k": 0,
+      "n": 381,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.01
+      ]
+    }
+  },
+  "by_category": {
+    "instruction": {
+      "k": 0,
+      "n": 381,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.01
+      ]
+    }
+  }
+}

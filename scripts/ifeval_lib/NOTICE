@@ -1,0 +1,2 @@
+Vendored from lm-evaluation-harness (lm_eval/tasks/ifeval), originally Google Research IFEval.
+Licensed under the Apache License 2.0 (see file headers). Only the import paths were changed.

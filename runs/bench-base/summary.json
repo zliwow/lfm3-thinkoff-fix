@@ -1,0 +1,133 @@
+{
+  "name": "bench-base",
+  "model": "LiquidAI/LFM3-1.7B",
+  "revision": "f382538cba9c99c6706a608e91c567c7b530b751",
+  "split": "all",
+  "n": 2130,
+  "gen_kwargs": {
+    "max_new_tokens": 1024,
+    "do_sample": true,
+    "temperature": 0.1,
+    "top_k": 50,
+    "repetition_penalty": 1.1
+  },
+  "edit": null,
+  "system": null,
+  "dtype": "bfloat16",
+  "device": "mps",
+  "versions": {
+    "torch": "2.15.0",
+    "transformers": "5.22.1",
+    "python": "3.12.11"
+  },
+  "minutes": 289.3,
+  "tag_leak": {
+    "k": 329,
+    "n": 2130,
+    "rate": 0.1545,
+    "ci95": [
+      0.1397,
+      0.1704
+    ]
+  },
+  "soft_leak": {
+    "k": 584,
+    "n": 2130,
+    "rate": 0.2742,
+    "ci95": [
+      0.2557,
+      0.2935
+    ]
+  },
+  "hit_limit": {
+    "k": 507,
+    "n": 2130,
+    "rate": 0.238,
+    "ci95": [
+      0.2204,
+      0.2566
+    ]
+  },
+  "runaway": {
+    "k": 462,
+    "n": 2130,
+    "rate": 0.2169,
+    "ci95": [
+      0.1999,
+      0.2349
+    ]
+  },
+  "closed": {
+    "k": 314,
+    "n": 2130,
+    "rate": 0.1474,
+    "ci95": [
+      0.133,
+      0.1631
+    ]
+  },
+  "thinking": false,
+  "bad": {
+    "k": 687,
+    "n": 2130,
+    "rate": 0.3225,
+    "ci95": [
+      0.303,
+      0.3427
+    ]
+  },
+  "math_accuracy": {
+    "k": 1068,
+    "n": 1279,
+    "rate": 0.835,
+    "ci95": [
+      0.8137,
+      0.8544
+    ]
+  },
+  "start": {
+    "<think>": 21,
+    "We": 1087,
+    "other": 1022
+  },
+  "by_split": {
+    "bench": {
+      "k": 329,
+      "n": 2130,
+      "rate": 0.1545,
+      "ci95": [
+        0.1397,
+        0.1704
+      ]
+    }
+  },
+  "by_category": {
+    "code": {
+      "k": 125,
+      "n": 470,
+      "rate": 0.266,
+      "ci95": [
+        0.228,
+        0.3077
+      ]
+    },
+    "instruction": {
+      "k": 23,
+      "n": 381,
+      "rate": 0.0604,
+      "ci95": [
+        0.0406,
+        0.089
+      ]
+    },
+    "math": {
+      "k": 181,
+      "n": 1279,
+      "rate": 0.1415,
+      "ci95": [
+        0.1235,
+        0.1617
+      ]
+    }
+  }
+}
